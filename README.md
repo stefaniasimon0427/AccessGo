@@ -2,14 +2,14 @@
 
 A starter monorepo for an accessibility-first mobility web app:
 - `frontend/`: React + Vite + TypeScript + Supabase Auth
-- `backend/`: FastAPI + Supabase/Postgres
+- `backend/`: ASP.NET Core (.NET 10) + Supabase/Postgres
 - `supabase/schema.sql`: tables, indexes, and Row Level Security policies
 
 **Important:** route data included in the UI is demo data. Live vehicle positions, verified wheelchair accessibility, ticketing/payments, and emergency dispatch need integrations with real providers and operational partners.
 
 ## 1. Requirements
 - Node.js 20+
-- Python 3.11+
+- .NET 10 SDK
 - A Supabase project
 
 ## 2. Configure Supabase
@@ -21,17 +21,11 @@ A starter monorepo for an accessibility-first mobility web app:
 ## 3. Run the backend
 ```bash
 cd backend
-python -m venv .venv
-# Windows PowerShell:
-.venv\Scripts\Activate.ps1
-# macOS/Linux:
-# source .venv/bin/activate
-pip install -r requirements.txt
 copy .env.example .env   # Windows; on macOS/Linux: cp .env.example .env
 # Fill in SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, SUPABASE_ANON_KEY
-uvicorn app.main:app --reload --port 8000
+dotnet run --project AccessGo.Api --urls http://localhost:8000
 ```
-API docs: http://localhost:8000/docs
+Health check: http://localhost:8000/health
 
 ## 4. Run the frontend
 In a second terminal:

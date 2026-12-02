@@ -9,5 +9,8 @@ dist/
 .DS_Store
 # AccessGo
 backend/.venv/
+backend/*/bin/
+backend/*/obj/
+*.user
 frontend/node_modules/
 frontend/dist/
