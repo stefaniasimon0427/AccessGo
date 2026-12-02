@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/indiamap.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/transitpanel.tsx","./src/lib/api.ts","./src/lib/supabase.ts"],"version":"5.6.3"}
